@@ -1,0 +1,16 @@
+node_modules
+.git
+.env
+.env.*
+!.env.example
+playwright-report
+test-results
+*.log
+.DS_Store
+.vercel
+.expo
+mobile
+mobile-planning
+tests
+e2e
+supabase/.temp

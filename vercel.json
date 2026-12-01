@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/client",
+  "rewrites": [
+    { "source": "/api/public/observations.geojson", "destination": "/api/public-observations-geojson" },
+    { "source": "/api/:path*", "destination": "/api/index?path=/api/:path*" },
+    { "source": "/webhook", "destination": "/api/webhook?path=/webhook" },
+    { "source": "/webhook/:path*", "destination": "/api/webhook?path=/webhook/:path*" },
+    { "source": "/internal", "destination": "/api/internal?path=/internal" },
+    { "source": "/internal/:path*", "destination": "/api/internal?path=/internal/:path*" },
+    { "source": "/health", "destination": "/api/health?path=/health" },
+    { "source": "/((?!api(?:/|$)|webhook(?:/|$)|internal(?:/|$)|health(?:/|$)|.*\\.[^/]+$).*)", "destination": "/index.html" }
+  ]
+}

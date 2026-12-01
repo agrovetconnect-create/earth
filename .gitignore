@@ -1,0 +1,12 @@
+node_modules/
+.env
+playwright-report/
+test-results/
+*.log
+.DS_Store
+
+.env.local
+.env.*.local
+.vercel
+.expo/
+supabase/.temp/
